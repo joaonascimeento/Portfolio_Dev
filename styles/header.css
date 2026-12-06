@@ -1,0 +1,142 @@
+header {
+    position: relative;
+    display: flow-root;
+}
+
+#profile-info {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 56px;
+    padding-top: 120px;
+}
+
+.background-image-info {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%; 
+    height: auto; 
+    overflow: hidden; 
+
+    img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.profile-picture,
+.presentation {
+    position: relative; /*permite ter itens sobrepostos quando position:absolute está aplicado neles*/
+    z-index: 1; /*traz para o primeiro plano, Permite controlar a camada deles com position: relative que está aplicado à #profile-info.*/
+}
+
+.profile-picture {
+    width: 110px;
+    height: 110px;
+    flex: none; /*Impede que o Flexbox diminua ou aumente essa caixinha para tentar reorganizar o espaço.*/ 
+
+}
+
+#photo {
+
+    /* Border */
+
+    position: absolute;
+    width: 96px;
+    height: 96px;
+    left: 8px;
+    top: 8px;
+
+    /* Main/Red */
+    border: 2px solid #E3646E;
+    padding: 4px;
+    border-radius: 999px;
+
+    margin: 0;
+}
+
+#vector-profile {
+    /* Code */
+
+position: absolute;
+width: 31px;
+height: 25px;
+left: 78px;
+top: 78px;
+
+}
+
+.presentation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+    
+
+    width: 680px;
+    
+    h3 {
+        font: var(--subtitle);
+        color: var(--gray-200);
+        padding-bottom: 8px;
+
+        span {
+            color: var(--red);
+        }
+    }
+
+    h1 {
+        font: var(--title-lg);
+        color: var(--gray-100);
+        padding-bottom: 20px;
+    }
+
+    p {
+        font: var(--text-sm);
+        color: var(--gray-300);
+        padding-bottom: 0;
+        
+    }
+}
+
+#atribute-list {
+    display: flex;
+    position: relative;
+    z-index: 1;
+    font: var(--text-md);
+    color: var(--gray-200); 
+    gap: 16px; 
+    justify-content: center;
+    margin-top: 80px;
+    
+    a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 16px;
+        text-decoration: none;
+        color: inherit;
+        background-color: var(--gray-400);
+        border-radius: 30px;
+
+        img {
+            display: block;
+            align-items: center;
+
+        }
+    }
+
+}
+
+#vector-double-down {
+    position: relative;
+    z-index: 1;
+    margin-top: 94px;
+    margin-bottom: 57px;
+    display: flex;
+    justify-content: center;
+}
