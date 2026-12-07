@@ -65,3 +65,41 @@
     padding: 20px 8px 8px;
 }
 
+#my-services {
+    background-color: var(--gray-600);
+    padding-top: 88px;
+}
+
+.services-content {
+
+    padding: 20px;
+
+    h4 {
+        font: var(--title-sm);
+        color: var(--gray-100);
+        padding-bottom: 8px;
+    }
+
+    p {
+        font: var(--text-sm);
+        color: var(--gray-200);
+    }
+}
+
+.grid-services {
+    display: grid; 
+    grid-template-columns: repeat(3, 280px);
+    justify-content: center;
+    gap: 24px;
+}
+
+.card-services {
+    border-radius: 12px;
+    border: 2px solid var(--gray-500);
+    margin-bottom: 120px;
+
+    img {
+        padding-top: 20px;
+        padding-left: 20px;
+    }
+}
